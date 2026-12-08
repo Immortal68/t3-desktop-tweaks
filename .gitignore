@@ -1,0 +1,11 @@
+# Public source only. Add new paths deliberately.
+*
+!/.gitignore
+!/.gitattributes
+!/LICENSE
+!/README.md
+!/tweak.mjs
+!/src/
+!/src/*.mjs
+!/test/
+!/test/*.mjs
